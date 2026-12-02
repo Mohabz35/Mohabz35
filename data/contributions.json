@@ -1,22 +1,22 @@
 {
   "username": "Mohabz35",
-  "generated_at": "2026-11-30T18:06:37Z",
+  "generated_at": "2026-12-02T00:57:41Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 128,
-  "active_days": 48,
-  "avg_per_active_day": 2.7,
+  "total_contributions": 129,
+  "active_days": 49,
+  "avg_per_active_day": 2.6,
   "current_streak": {
-    "length": 10,
-    "start": "2026-11-20",
-    "end": "2026-11-29"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
-    "length": 10,
+    "length": 11,
     "start": "2026-11-20",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "best_day": {
     "date": "2026-08-26",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 32
+      "total": 33
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1904,6 +1908,16 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
